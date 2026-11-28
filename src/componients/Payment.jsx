@@ -23,7 +23,7 @@ const Payment = ({ id }) => {
             <h3>Delivery Address</h3>
           </div>
           <div className="payment-address">
-            <p>{user.email || " no user logged in"}</p>
+            <p>{user?.email || " no user logged in"}</p>
             <p>Hama-Syria</p>
           </div>
         </div>
