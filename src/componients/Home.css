@@ -1,0 +1,18 @@
+.home .container {
+  display: flex;
+  flex-direction: column;
+}
+.home .container .image-home {
+  height: 475px;
+  margin: 7px 0px;
+  object-fit: cover;
+  width: 100%;
+  flex-shrink: 0;
+  box-shadow: 0px -1px 10px 3px blue;
+}
+.home .container .home-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}

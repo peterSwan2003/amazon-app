@@ -1,0 +1,37 @@
+.login {
+  padding: 20px;
+  border: 1px solid blue;
+  margin: 20px auto;
+  width: 400px;
+  border-radius: 10px;
+}
+.login img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: -10px;
+}
+.login form {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.login form input {
+  width: 100%;
+  padding: 5px 0px;
+  margin-bottom: 10px;
+}
+.login form button {
+  padding: 10px;
+  font-weight: 600;
+  border: 2px solid rgb(118, 178, 247);
+  background-color: blue;
+  color: white;
+  transition: 0.5s all;
+  border-radius: 10px;
+}
+.login form button:hover {
+  color: blue;
+  border-color: blue;
+  background-color: white;
+  font-size: 16px;
+}

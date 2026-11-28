@@ -1,0 +1,27 @@
+.subtotal p {
+  font-size: 18px;
+}
+.subtotal p strong {
+  font-size: 20px;
+  font-weight: 500;
+  color: blue;
+}
+.subtotal .subtotal-gift input {
+  margin-right: 5px;
+}
+.subtotal button {
+  padding: 10px;
+  width: 100%;
+  font-weight: 600;
+  border: 2px solid rgb(118, 178, 247);
+  background-color: blue;
+  color: white;
+  transition: 0.5s all;
+  margin: 5px;
+  border-radius: 10px;
+}
+.subtotal button:hover {
+  color: blue;
+  border-color: blue;
+  background-color: white;
+}

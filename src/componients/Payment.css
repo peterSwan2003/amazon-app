@@ -1,0 +1,61 @@
+.payment .payment-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.payment h1 {
+  background-color: aqua;
+  padding: 40px 10px;
+  font-size: 40px;
+}
+.payment h1 a {
+  text-decoration: none;
+  font-size: 35px;
+  color: black;
+}
+.payment .payment-section {
+  display: flex;
+  padding: 10px 20px;
+  width: 100%;
+  gap: 20px;
+  justify-content: space-between;
+}
+.payment .payment-section h3 {
+  width: 200px;
+}
+.payment .payment-section .payment-address {
+  padding: 0px 15px;
+
+  width: 100%;
+  text-align: start;
+}
+.payment .payment-section .payment-items {
+  margin-top: -25px;
+  margin-bottom: 25px;
+  width: 100%;
+}
+.payment .payment-section:last-child {
+  border-top: 1px solid aqua;
+  padding: 30px;
+  width: 100%;
+}
+.payment .payment-section .payment-details {
+  width: 100%;
+  text-align: left;
+}
+.payment .payment-section:last-child button {
+  width: 100%;
+  padding: 10px;
+  font-weight: 600;
+  border: 2px solid rgb(118, 178, 247);
+  background-color: blue;
+  color: white;
+  transition: 0.5s all;
+  margin: 20px 0;
+}
+.payment .payment-section:last-child button:hover {
+  color: blue;
+  border-color: blue;
+  background-color: white;
+  font-size: 16px;
+}
